@@ -135,15 +135,15 @@ class ExploreApp extends App {
 
 	whatsnew = (
 		<div id="body">
-			<h1>What's new in AnuraOS {anura.version.pretty}?</h1>
+			<h1>What's new in Owen OS {anura.version.pretty}?</h1>
 			<p>
 				This version resolves a bug where certain portions of the OOBE were
-				displayed incorrectly. The release notes for AnuraOS 2.1.0 continue
+				displayed incorrectly. The release notes for Owen OS 2.1.0 continue
 				below.
 			</p>
 			<h2>Experimental OPFS filesystem driver</h2>
 			<p>
-				AnuraOS 2.1 includes an experimental filesystem driver for the Origin
+				Owen OS 2.1 includes an experimental filesystem driver for the Origin
 				Private File System (OPFS). This greatly improves the speed of file
 				operations. You can enable it in{" "}
 				<span>
@@ -156,7 +156,7 @@ class ExploreApp extends App {
 			</p>
 			<h2>VSCode Support</h2>
 			<p>
-				AnuraOS 2.1 is the first version to include support for Visual Studio
+				Owen OS 2.1 is the first version to include support for Visual Studio
 				Code. You can download it from the Developer Repository in{" "}
 				<span>
 					<img
@@ -179,13 +179,13 @@ class ExploreApp extends App {
 		<div id="body" class="v86">
 			<h1>Using the x86 Subsystem</h1>
 			<p>
-				AnuraOS includes an x86 subsystem (based on{" "}
+				Owen OS includes an x86 subsystem (based on{" "}
 				<a
 					href="javascript:anura.apps['anura.browser'].open(['https://github.com/copy/v86']);" // using dreamland on:click or html onclick makes the link not blue
 				>
 					v86
 				</a>
-				), which lets you run real Linux within Anura.
+				), which lets you run real Linux within Owen OS.
 				{anura.x86 === undefined && (
 					<p>
 						It seems like you dont have the subsystem enabled. You can install
@@ -232,10 +232,10 @@ class ExploreApp extends App {
 	welcome = (
 		<div id="body">
 			<div class="head">
-				<img src="/icon.png" alt="AnuraOS Logo" />
-				<h1>Welcome to AnuraOS!</h1>
+				<img src="/icon.png" alt="Owen OS Logo" />
+				<h1>Welcome to Owen OS!</h1>
 			</div>
-			<h2>What is AnuraOS?</h2>
+			<h2>What is Owen OS?</h2>
 			<p>
 				AnuraOS is a desktop environment made for development that runs right in
 				your browser. It features full Linux emulation and a robust app
@@ -243,15 +243,15 @@ class ExploreApp extends App {
 			</p>
 			<h2>Getting Started</h2>
 			<p>
-				AnuraOS functions just like your average desktop: you can launch apps
+				Owen OS functions just like your average desktop: you can launch apps
 				from the launcher (accessible via the button in the bottom-left, or
 				pressing the Meta key), drag windows around, and pin apps to the
-				taskbar. AnuraOS is visually based off of Google's ChromeOS.
+				taskbar. Owen OS is visually based off of Google's ChromeOS.
 			</p>
 
 			<h2>Get new apps</h2>
 			<p>
-				To install more native Anura apps, you can head to the{" "}
+				To install more native apps, you can head to the{" "}
 				<span>
 					<img
 						src="/apps/marketplace.app/playstore.webp"
@@ -263,7 +263,7 @@ class ExploreApp extends App {
 			</p>
 			<h2>Customize your experience</h2>
 			<p>
-				AnuraOS has robust customization features. You can change the wallpaper
+				Owen OS has robust customization features. You can change the wallpaper
 				and system colors using{" "}
 				<span>
 					<a href="javascript:anura.apps['anura.wallpaper'].open();">
@@ -277,7 +277,7 @@ class ExploreApp extends App {
 				.
 			</p>
 			<p>
-				For advanced users, Anura will execute any files in the /usr/init folder
+				For advanced users, Owen OS will execute any files in the /usr/init folder
 				as JavaScript code on boot.
 			</p>
 		</div>
@@ -327,7 +327,7 @@ class ExploreApp extends App {
 
 	async open(args: string[] = []): Promise<WMWindow | undefined> {
 		const win = anura.wm.create(this, {
-			title: "Explore AnuraOS",
+			title: "Explore Owen OS",
 			width: `calc(${window.innerHeight * 0.6}px * 16 / 10)`, // manually calculating to prevent wonky behaviour on window resize
 			height: `${window.innerHeight * 0.6}px`,
 		});
