@@ -24,7 +24,7 @@ class AboutApp extends App {
 					<button
 						on:click={() => {
 							anura.apps["anura.browser"].open([
-								`https://github.com/MercuryWorkshop/anuraOS/commit/${this.getOSBuild()}`,
+								`https://github.com/owenfun07/owen-os/commit/${this.getOSBuild()}`,
 							]);
 						}}
 						class="aboutapp-link-button"
@@ -38,7 +38,7 @@ class AboutApp extends App {
 				{$if(
 					anura.settings.get("x86-disabled"),
 					<p>
-						Anura x86 subsystem disabled. <br /> Enable it in{" "}
+						Owen OS x86 subsystem disabled. <br /> Enable it in{" "}
 						<button
 							on:click={() => {
 								anura.apps["anura.settings"].open();
@@ -49,15 +49,15 @@ class AboutApp extends App {
 						</button>
 						.
 					</p>,
-					<p>Anura x86 subsystem enabled.</p>,
+					<p>Owen OS x86 subsystem enabled.</p>,
 				)}
 
 				<br />
 
 				{$if(
 					anura.settings.get("bootFromOPFS"),
-					<p>Anura is booting from OPFS.</p>,
-					<p>Anura OPFS boot disabled.</p>,
+					<p>Owen OS is booting from OPFS.</p>,
+					<p>Owen OS OPFS boot disabled.</p>,
 				)}
 
 				<br />
