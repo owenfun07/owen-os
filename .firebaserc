@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "owen-fun"
+  },
+  "targets": {
+    "owen-fun": {
+      "hosting": {
+        "owen-os": [
+          "owen-os"
+        ]
+      }
+    }
+  }
+}
