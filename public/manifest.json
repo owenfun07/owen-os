@@ -1,14 +1,14 @@
 {
-	"name": "AnuraOS",
+	"name": "Owen OS",
 	"icons": [
 		{
-			"src": "pwa_icon.png",
-			"sizes": "16x16 32x32 48x48 72x72 96x96 128x128 256x256 512x512 1024x1024 2048x2048",
-			"type": "image/png",
+			"src": "assets/images/owen-os-mark.svg",
+			"sizes": "any",
+			"type": "image/svg+xml",
 			"purpose": "any maskable"
 		}
 	],
-	"short_name": "AnuraOS",
+	"short_name": "Owen OS",
 	"start_url": "/",
 	"display_override": [
 		"window-controls-overlay",
