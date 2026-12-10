@@ -1,5 +1,5 @@
 class AboutApp extends App {
-	name = "About Anura";
+	name = "About Owen OS";
 	package = "anura.about";
 	icon = "/assets/icons/aboutapp.png";
 
@@ -18,7 +18,7 @@ class AboutApp extends App {
 			</div>
 			<div class="aboutapp-logo-divider"></div>
 			<div class="aboutapp-content">
-				<p>AnuraOS</p>
+				<p>Owen OS</p>
 				<p>
 					Version {anura.version.codename} ({anura.version.pretty}) (OS build{" "}
 					<button
