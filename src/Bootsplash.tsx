@@ -1,6 +1,6 @@
 const bootsplash = (
 	<div class="bootsplash">
-		<img src="/assets/images/bootsplash.png" />
+		<img class="owen-os-boot-logo" src="/assets/images/owen-os-logo.svg" alt="Owen OS" />
 		<br id="systemstatus-br" style="display: none;" />
 		<h2 id="systemstatus" style="display: none;"></h2>
 	</div>
@@ -8,7 +8,7 @@ const bootsplash = (
 
 const bootsplashMobile = (
 	<div class="bootsplash">
-		<img src="/icon.png" width="125" height="108.5" />
+		<img class="owen-os-boot-mark" src="/assets/images/owen-os-mark.svg" width="125" height="125" alt="Owen OS" />
 		<br id="systemstatus-br" style="display: none;" />
 		<h2 id="systemstatus" style="display: none;"></h2>
 	</div>
