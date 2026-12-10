@@ -91,6 +91,28 @@ nav li {
 	transform: scale(1);
 }
 
+.bootsplash .owen-os-boot-logo {
+	 display: block;
+	 width: min(72vw, 600px);
+	 max-height: 62vh;
+	 height: auto;
+	 object-fit: contain;
+}
+
+.bootsplash .owen-os-boot-mark {
+	 display: block;
+	 width: 125px;
+	 height: 125px;
+	 object-fit: contain;
+}
+
+@media (max-width: 600px) {
+	.bootsplash .owen-os-boot-logo {
+		width: min(86vw, 460px);
+		max-height: 55vh;
+	}
+}
+
 .bootsplash.hide {
 	opacity: 0;
 	pointer-events: none;
