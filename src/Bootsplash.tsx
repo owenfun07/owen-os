@@ -16,7 +16,7 @@ const bootsplashMobile = (
 
 const gangstaBootsplash = (
 	<div class="bootsplash">
-		<img src="/assets/images/bootsplash.png" />
+		<img class="owen-os-boot-logo" src="/assets/images/owen-os-logo.svg" alt="Owen OS" />
 		<h2 style="font-size: 55px; margin-top: 1rem; color: #DFDEDE;">
 			Gangster Edition
 		</h2>
