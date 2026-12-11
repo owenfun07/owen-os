@@ -47,6 +47,7 @@ function RepoItem() {
 
 	return html`
 		<div
+			bind:this=${use(this.root)}
 			class=${[
 				"repoItem",
 				use(state.currentRepo, (repo) =>
