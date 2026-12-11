@@ -19,7 +19,7 @@ class RecoveryApp extends App {
 		}
 
 		.recovery-logo-img {
-			background-image: url("/assets/icons/verificationoff.png");
+			background-image: url("/assets/images/owen-os-mark.svg");
 			background-size: contain;
 			height: 128px;
 			width: 128px;
