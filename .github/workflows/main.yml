@@ -69,6 +69,18 @@ jobs:
           rewriter-path: external/anura-browserjs/packages/scramjet/packages/core/rewriter
           github-token: ${{ github.token }}
 
+      # The x86 Alpine image is generated at build time; it is not stored in Git.
+      # Only build it for deployable main-branch runs, not pull requests.
+      - name: Setup Rust nightly for Alpine image
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: dtolnay/rust-toolchain@nightly
+        with:
+          targets: i686-unknown-linux-gnu
+
+      - name: Build x86 Alpine subsystem images
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: make rootfs-alpine
+
       - name: Pack Anura
         run: make static
 
