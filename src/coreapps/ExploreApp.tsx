@@ -232,7 +232,7 @@ class ExploreApp extends App {
 	welcome = (
 		<div id="body">
 			<div class="head">
-				<img src="/icon.png" alt="Owen OS Logo" />
+				<img src="/assets/images/owen-os-mark.svg" alt="Owen OS Logo" />
 				<h1>Welcome to Owen OS!</h1>
 			</div>
 			<h2>What is Owen OS?</h2>
