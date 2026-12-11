@@ -237,7 +237,7 @@ class ExploreApp extends App {
 			</div>
 			<h2>What is Owen OS?</h2>
 			<p>
-				AnuraOS is a desktop environment made for development that runs right in
+				Owen OS is a desktop environment made for development that runs right in
 				your browser. It features full Linux emulation and a robust app
 				ecosystem.
 			</p>
