@@ -20,7 +20,7 @@
 	transition: background 1s ease-in-out;
 	/* height: 100%; */
 	/* border-radius: 10%; */
-	background: url(icon.png);
+	background: url(/assets/images/owen-os-mark.svg);
 	background-size: contain;
 	background-repeat: no-repeat;
 	height: 128px;
