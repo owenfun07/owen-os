@@ -23,7 +23,7 @@
 		"applist": ["anura.browser", "anura.settings", "anura.fsapp"],
 		"clampWindows": true,
 		"launcher-keybind": true,
-		"relay-url": "wss://relay.widgetry.org/"
+		"wisp-url": "wss://anura.pro/"
 	},
 	"x86": {
 		"alpine": {
